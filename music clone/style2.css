@@ -15,9 +15,7 @@
     padding: 0;
 }
 
-/* nav {
-    font-family: 'Ubuntu', sans-serif;
-} */
+
 
 nav {
     display: flex;
@@ -27,32 +25,10 @@ nav {
     /* Or any dark color */
     padding: 10px 30px;
     color: white;
-    /* font-family: 'Varela Round', sans-serif; */
     font-family: 'Poppins', sans-serif;
 
 }
 
-/* #backgroundd {
-  position: fixed;
-  top: 0;
-  left: 0;
-  height: 100%;
-  width: 100%;
-  background-size: cover;
-  background-position: center;
-  filter: blur(15px);
-  z-index: -1;
-} */
-
-
-/* nav ul {
-    display: flex;
-    list-style-type: none;
-    height: 60px;
-    align-items: center;
-    background-color: black;
-    color: white;
-} */
 
 .nav-left {
     list-style: none;
@@ -66,7 +42,6 @@ nav {
     /* bold */
     font-size: 18px;
     text-transform: uppercase;
-    /* optional: makes it look bold/capital */
 }
 
 .nav-left a {
@@ -75,20 +50,15 @@ nav {
     font-weight: 500;
     transition: color 0.2s;
     font-weight: 600;
-    /* bold */
     font-size: 18px;
     text-transform: uppercase;
-    /* optional: makes it look bold/capital */
 }
 
 .nav-left a:hover {
     color: #1db954;
-    /* Spotify green */
 }
 
-/* nav ul li {
-    padding: 0 12px;
-} */
+
 
 .nav-left .brand {
     font-weight: bold;
@@ -97,22 +67,13 @@ nav {
     gap: 10px;
 }
 
-/* .brand img {
-    width: 50px;
-    padding: 0 8px;
 
-} */
 
 .nav-left .brand img {
     height: 30px;
 }
 
-/* .brand {
-    display: flex;
-    align-items: center;
-    font-weight: bolder;
-    font-size: 1.3rem;
-} */
+
 
 .login-btn {
     background-color: transparent;
@@ -143,15 +104,12 @@ nav {
     font-weight: 500;
     transition: color 0.2s;
     font-weight: 600;
-    /* bold */
     font-size: 18px;
     text-transform: uppercase;
-    /* optional: makes it look bold/capital */
 }
 
 .nav-right a:hover {
     color: #1db954;
-    /* Spotify green */
 }
 
 
@@ -160,11 +118,8 @@ nav {
 .main-content {
     display: flex;
     width: 100%;
-    /*align-items: flex-start;  optional for vertical alignment */
     gap: 20px;
-    /* adds spacing between library and container */
     padding: 20px;
-    /* optional outer spacing */
     align-items: stretch;
     box-sizing: border-box;
 }
@@ -200,26 +155,10 @@ nav {
 
 .library ul li:hover {
     color: #1db954;
-    /* Spotify green */
 }
 
 
-/* .container {
-    min-height: 75vh;
-    background-color: #1a1a1a;
-    color: white;
-    font-family: 'Varela Round', sans-serif;
-    display: flex;
-    width: 70%;
-    /* margin: 20px auto; */
-    /* margin: 20px 0 20px 0; 
-    border-radius: 12px;
-    padding: 34px;
-    /* background-image: url('bg1.jpg'); 
 
-
-} 
-*/
 
 #Containerbackground {
     min-height: 75vh;
@@ -231,17 +170,13 @@ nav {
     border-radius: 12px;
     padding: 34px;
 
-    /* ✅ Add these lines for background image styling */
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-blend-mode: overlay;
     transition: background-image 0.5s ease-in-out;
 
-    
-
-    /* Optional: Add a semi-transparent overlay effect */
-    background-color: rgba(0, 0, 0, 0.6); /* darkens the background slightly for readability */
+        background-color: rgba(0, 0, 0, 0.6); 
 }
 
 
